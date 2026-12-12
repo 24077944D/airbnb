@@ -193,7 +193,7 @@ export default function HomePage() {
       {/* ── Your Reservations ── */}
       <section className="page-Home__reservations">
         <div className="page-Home__container">
-          <h2 className="page-Home__section-title">Your reservations</h2>
+          <h2 className="page-Home__section-title">Your Reservations</h2>
           <div className="page-Home__reservations-viewport">
             <div className="page-Home__reservations-row" style={{ transform: showEnd ? "translateX(-480px)" : "translateX(0)", transition: "transform 0.3s ease" }}>
               {reservationData.map((res) => (
